@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data: blob:; media-src https: blob:; font-src 'self'; connect-src 'self' https:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f6f4fb">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Offline question bank for NEET PG, INI-CET and FMGE practice.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quiz Hub">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>Quiz Hub</title>
+<link rel="stylesheet" href="styles.css">
+<script src="early.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#view">Skip to content</a>
+<div id="banners" role="region" aria-label="Notices"></div>
+<main id="view" tabindex="-1"></main>
+<nav id="tabbar" class="tabbar" aria-label="Main" hidden></nav>
+<noscript><p>Quiz Hub needs JavaScript to run.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
