@@ -1,8 +1,8 @@
 // Quiz Hub service worker. Caches only the app shell (this build's files). Question packs and progress live in
 // IndexedDB and are never touched here. A new version waits until the person taps "Update" in the app.
-const VERSION = '1.0.0-1f2ab6bf';
+const VERSION = '1.1.0-92043549';
 const CACHE = 'qh-shell-' + VERSION;
-const FILES = ["./","app.js","early.js","fonts/inter-greek-wght-normal.woff2","fonts/inter-latin-ext-wght-normal.woff2","fonts/inter-latin-wght-normal.woff2","fonts/orbitron.woff2","fonts/source-serif-4-greek-wght-normal.woff2","fonts/source-serif-4-latin-ext-wght-normal.woff2","fonts/source-serif-4-latin-wght-normal.woff2","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","manifest.webmanifest","styles.css"];
+const FILES = ["./","app.js","early.js","fonts-pdf/DejaVuSans-Bold.ttf","fonts-pdf/DejaVuSans-BoldOblique.ttf","fonts-pdf/DejaVuSans-Oblique.ttf","fonts-pdf/DejaVuSans.ttf","fonts-pdf/LICENSE-DejaVu.txt","fonts/inter-greek-wght-normal.woff2","fonts/inter-latin-ext-wght-normal.woff2","fonts/inter-latin-wght-normal.woff2","fonts/orbitron.woff2","fonts/source-serif-4-greek-wght-normal.woff2","fonts/source-serif-4-latin-ext-wght-normal.woff2","fonts/source-serif-4-latin-wght-normal.woff2","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","manifest.webmanifest","pdf.js","styles.css"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
